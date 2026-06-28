@@ -1,0 +1,14 @@
+Navigation
+
+########################################################################
+
+https://trunk-maria.nightly.sakaiproject.org/portal/
+1. Click the link with text "New Account"
+2. Wait 3 seconds for new page to load
+3. Scroll to bottom of the page
+4. Click the link with text "About"
+5. Wait 3 seconds for new page to load
+6. Click the link with text "Acknowledgements"
+7. Wait 3 seconds
+
+########################################################################

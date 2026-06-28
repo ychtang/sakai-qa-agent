@@ -1,0 +1,21 @@
+Type Content
+
+########################################################################
+https://trunk-maria.nightly.sakaiproject.org/portal/
+1. Find the input field "Username" and type "test111"
+2. Find the input field "Password" and type "test111"
+3. Click the Login button
+4. Wait for page load - wait 15 seconds
+5. Verify you have successfully login 
+
+########################################################################
+
+1. Click the link with text "About"
+2. Wait 3 seconds for new page to load
+3. Click the link with text "Acknowledgements"
+4. Wait 3 seconds
+5. Find the input field "Username" and type "test111"
+6. Find the input field "Password" and type "test111"
+7. Click the Login button
+8. Wait for page load - wait 15 seconds
+9. Verify you have successfully login 

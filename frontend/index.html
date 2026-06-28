@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakai QA Agent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sakai QA Agent</h1>
+        <!--<p class="subtitle">Test educational websites with AI automation</p> -->
+        
+        <div class="form-section">
+            <div class="form-group">
+                <label for="url">Test Server URL:</label>
+                <input type="text" id="url" placeholder="https://trunk-maria.nightly.sakaiproject.org/" value="https://trunk-maria.nightly.sakaiproject.org/">
+            </div>
+            
+            <div class="form-group">
+                <label for="steps">Test Steps (one per line):</label>
+                <textarea id="steps" rows="8" placeholder="Example:
+1. Click the login button
+2. Type 'test@example.com' in email field
+3. Type 'password123' in password field
+4. Click submit
+5. Wait for dashboard to load"></textarea>
+            </div>
+            
+            <div class="button-group">
+                <button id="startBtn" class="btn btn-primary">▶ Start Test</button>
+                <button id="stopBtn" class="btn btn-secondary" disabled>⏹ Stop Test</button>
+            </div>
+        </div>
+        
+        <div class="status-section">
+            <div class="status-header">
+                <h2>Test Status</h2>
+                <div class="status-indicator" id="statusIndicator">● Idle</div>
+            </div>
+            
+            <div class="log-container">
+                <pre id="logOutput">Ready to start test...</pre>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
